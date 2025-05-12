@@ -30,9 +30,9 @@ Before running the pipeline, activate the Conda environment:
 
     (To deactivate the environment later, use `conda deactivate`).
 
-2.  **Navigate to the scripts directory:**
+### 2.  **Navigate to the scripts directory:**
 
-    Change into the directory where the pipeline scripts are located:
+Change into the directory where the pipeline scripts are located:
 
     ```bash
     cd /path/to/your/cloned/dRNASeq/scripts      # (Replace `/path/to/your/cloned/dRNASeq/scripts` with the actual path to the repository on your system)
@@ -47,14 +47,14 @@ Merge all FASTQ files from a single barcode using the 2.merge.sh script:
 ./merge.sh <input directory>     #Replace <input_directory> with the path to your raw FASTQ files.
 ```
 
-## Step 2. Quality Control (QC)  
+### Step 2. Quality Control (QC)  
 Perform QC on the merged fastq files.
 
 ```bash
 ./3.qc.sh
 ```
 
-## Step 3. Trimming  
+### Step 3. Trimming  
 Trim full-length nanopore cDNA reads using Pychopper.
 
 ```bash
@@ -63,24 +63,24 @@ Trim full-length nanopore cDNA reads using Pychopper.
 
 (Optional: Re-run `3.qc.sh` after trimming to assess post-trimming quality. Back up the original QC reports before rerunning the script, as they will be overwritten!)
 
-## Step 4. Mapping  
+### Step 4. Mapping  
 The mapping process follows a cascading approach. First, reads are aligned to the human reference genome using minimap2. Any reads that do not align are then remapped to the Candida albicans genome. The remaining unmapped reads are finally mapped to a reference set of bacterial genomes associated with bacterial vaginosis. To run the mapping step, execute:
 
 ```bash
 ./5.minimap2.py
 ```
 
-## Step 5. Counting  
+### Step 5. Counting  
 Counting the genes is performed with the featureCounts tool. Run the `6.counting.sh` script.
 
 ```bash
 ./6.counting.sh
 ```
 
-## Step 6. (optional): Taxonomic classification of unmapped reads with Kraken2.
+### Step 6. (optional): Taxonomic classification of unmapped reads with Kraken2.
 
 ```bash
 ./7.kraken.sh
 ```
 
-## Step 7. Differential gene expression analysis in R (not yet implemented).
+### Step 7. Differential gene expression analysis in R (not yet implemented).
