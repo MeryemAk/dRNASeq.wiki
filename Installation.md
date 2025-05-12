@@ -4,13 +4,14 @@ This guide provides instructions for setting up the necessary environment and to
 
 ## Table of Contents
 
-1.  [Automated Installation](#automated-installation)
-2.  [Manual Installation](#manual-installation)
+1.  [Clone GitHub repository](#Clone-GitHub-repository)
+2.  [Automated Installation](#automated-installation)
+3.  [Manual Installation](#manual-installation)
     * [Miniconda Installation](#miniconda-installation)
     * [Conda Environment Setup](#conda-environment-setup)
-3.  [Conda Environment Creation (Detailed)](#conda-environment-creation-detailed)
+4.  [Conda Environment Creation (Detailed)](#conda-environment-creation-detailed)
 
-## 1. Clone Github repository
+## 1. Clone GitHub repository
 
 Before proceeding with either automated or manual installation, you need to clone the project's GitHub repository to your local machine. This will ensure you have all the necessary files, including the installation scripts and environment configuration.
 
