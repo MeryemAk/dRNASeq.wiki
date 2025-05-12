@@ -39,4 +39,4 @@ A new folder called `merged/` will be created under `1.data/`. These contain the
 ```bash
 ./3.qc.sh
 ```  
-A new folder `2.qc` is created, which holds both the NanoPlot reports per sample as well as the NanoComp report.
+A new folder `2.qc` is created, which holds both the NanoPlot reports per sample as well as the NanoComp report. The NanoPlot report is named `[samplename]_NanoPlot-report.html` and the NanoComp report is named `NanoComp-report.html`
