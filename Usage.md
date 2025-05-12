@@ -40,19 +40,22 @@ Before running the pipeline, activate the Conda environment:
 
 ## Running the Pipeline
 
-### Step 1. Merge all FASTQ files from a single barcode using the 2.merge.sh script:
+### Step 1. Merging  
+Merge all FASTQ files from a single barcode using the 2.merge.sh script:
 
 ```bash
 ./merge.sh <input directory>     #Replace <input_directory> with the path to your raw FASTQ files.
 ```
 
-## 2. Perform QC on the merged fastq files.
+## Step 2. Quality Control (QC)  
+Perform QC on the merged fastq files.
 
 ```bash
 ./3.qc.sh
 ```
 
-## 3. Trim full-length nanopore cDNA reads using Pychopper.
+## Step 3. Trimming  
+Trim full-length nanopore cDNA reads using Pychopper.
 
 ```bash
 ./4.trimming.sh
@@ -60,22 +63,24 @@ Before running the pipeline, activate the Conda environment:
 
 (Optional: Re-run `3.qc.sh` after trimming to assess post-trimming quality. Back up the original QC reports before rerunning the script, as they will be overwritten!)
 
-## 4. The mapping process follows a cascading approach. First, reads are aligned to the human reference genome using minimap2. Any reads that do not align are then remapped to the Candida albicans genome. The remaining unmapped reads are finally mapped to a reference set of bacterial genomes associated with bacterial vaginosis. To run the mapping step, execute:
+## Step 4. Mapping  
+The mapping process follows a cascading approach. First, reads are aligned to the human reference genome using minimap2. Any reads that do not align are then remapped to the Candida albicans genome. The remaining unmapped reads are finally mapped to a reference set of bacterial genomes associated with bacterial vaginosis. To run the mapping step, execute:
 
 ```bash
 ./5.minimap2.py
 ```
 
-## 5. Counting the genes is performed with the featureCounts tool. Run the `6.counting.sh` script.
+## Step 5. Counting  
+Counting the genes is performed with the featureCounts tool. Run the `6.counting.sh` script.
 
 ```bash
 ./6.counting.sh
 ```
 
-## 6. (optional): Taxonomic classification of unmapped reads with Kraken2.
+## Step 6. (optional): Taxonomic classification of unmapped reads with Kraken2.
 
 ```bash
 ./7.kraken.sh
 ```
 
-## 7. Differential gene expression analysis in R (not yet implemented).
+## Step 7. Differential gene expression analysis in R (not yet implemented).
