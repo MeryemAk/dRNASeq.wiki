@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide provides instructions for setting up the necessary environment and tools for your project on a Linux system. It covers both automated and manual installation methods.
 
 ## Table of Contents
