@@ -37,3 +37,78 @@ Input should look like one of these examples:
    - [--t_kraken]: (default: 4) Number of threads used for Kraken2 taxonomic classification
  * Other:
    - [--ignore_errors] (default: false) Option to continue running the pipeline even if errors occur 
+
+## Config file
+In the config file (nextflow.config), the default parameters can be adjusted, f. ex. the threads used for all the different processes.
+Next tot the parameter settings, computing resources can also be modified:
+```bash
+executor {
+  name = 'local'
+  queueSize = 5
+  memory = '64 GB'
+  cpus = 32
+}
+```
+
+The maximum memory is limited by default on 64 GB, but should be adjusted to personal computer characteristics.
+queueSize is limited to 5, which means that only 5 processes can be executed at once. If the default number of threads are used, this means that 20 (5x4) threads at once will be used. 
+The user can also replace queueSize with "cpus" if wanted. 
+
+In the config file the containers can be easily adjusted if other containers and/or version of a tool want to be used.
+
+The report, trace and timeline section in the config file generates reports add the end of the workflow.
+
+## Output
+The output is structured in the following way:
+- 01.preprocessed_data (merged and unzipped FASTQ files)
+- 02.qc (NanoPlot and NanoComp output)
+- 03.trimming (Pychopper output)
+- 04.mapped_reads (mapped reads for human, Candida, and bacterial genomes)
+- 05.kraken (Kraken2 taxonomic classification output)
+- 06.quantification (gene counts for human, Candida and bacterial genomes - necessary for downstream analysis in R)
+
+Along with these outputdirectories, 2 Nextflow reports are also generated:
+- report: metrics about the workflow execution
+- timeline: timeline for all processes
+
+Output folder structure example:
+```bash
+<out_dir>/
+├── 01.preprocessed_data/         # Merged and unzipped FASTQ files
+│   ├── sample1.fastq
+│   ├── sample2.fastq
+│   └── ...
+├── 02.qc/                        # Output from NanoPlot and NanoComp
+│   ├── nanoplot/
+│   │   ├── NanoPlot-report.html
+│   │   └── ...
+│   └── nanocomp/
+│       ├── NanoComp-report.html
+│       └── ...
+├── 03.trimming/                  # Pychopper output (trimmed reads)
+│   ├── sample1_trimmed.fastq
+│   ├── sample2_trimmed.fastq
+│   └── ...
+├── 04.mapped_reads/             # BAM files: aligned reads
+│   ├── human/
+│   │   ├── sample1.bam
+│   │   └── ...
+│   ├── candida/
+│   │   ├── sample1.bam
+│   │   └── ...
+│   └── bacteria/
+│       ├── sample1.bam
+│       └── ...
+├── 05.kraken/                   # Kraken2 taxonomic classification output
+│   ├── kraken_report.txt
+│   └── kraken_summary.txt
+├── 06.quantification/           # featureCounts output
+│   ├── human_counts.txt
+│   ├── candida_counts.txt
+│   └── bacteria_counts.txt
+├── report.html                  # Nextflow execution report
+└── timeline.html                # Timeline of process execution
+```
+
+## Other remarks
+Each time Nextflow is executed, directories within the work directory are created where the processes run. Don't forget to empty this work direcotry regulary.
