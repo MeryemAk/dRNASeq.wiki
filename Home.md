@@ -9,7 +9,7 @@ dual RNA sequencing (dRNASeq) analysis is designed to enable researchers to iden
 New to dRNASeq? Here's how to get started:
 
 **Explore the Documentation:**
-    * **[Installation](Installation):** Learn how to install dRNASeq and its dependencies on your system.
-    * **[Usage](Usage):** Find detailed instructions and examples on how to run the dRNASeq pipeline and its individual tools.
-    * **[Examples](Examples):** Discover practical use cases and step-by-step tutorials demonstrating dRNASeq's functionalities.
-    * **[Data Formats](Data-Formats):** Understand the required input data formats and any specific formatting guidelines.
+    * **[Installation](Installation):** Learn how to install dRNASeq and its dependencies on your system.  
+    * **[Usage](Usage):** Find detailed instructions and examples on how to run the dRNASeq pipeline and its individual tools.  
+    * **[Examples](Examples):** Discover practical use cases and step-by-step tutorials demonstrating dRNASeq's functionalities.  
+    * **[Data Formats](Data-Formats):** Understand the required input data formats and any specific formatting guidelines.  
