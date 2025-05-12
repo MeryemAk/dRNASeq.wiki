@@ -29,7 +29,7 @@ cd dRNASeq/nanopack
 docker build -t nanopack:v1 .       # Takes approximately 45 minutes
 ```
 
-4) The data to be analyzed must also be placed in the dRNASeq folder. For details on the required input folder structure, refer to the mandatory parameters.
+4) The data to be analyzed must also be placed in the dRNASeq folder. For details on the required input folder structure, refer to the mandatory parameters under [Usage Nextflow](https://github.com/MeryemAk/dRNASeq/wiki/Usage-Nextflow).
 
 5) Before running the workflow for the first time, pull the Nextflow Docker image from Docker Hub. If you have already downloaded the image, you can skip this step and proceed to step 4.
 ```bash
