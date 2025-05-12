@@ -1,4 +1,4 @@
-This usage guide provides instructions on how to use the **dRNASeq** analysis pipeline. It assumes that you have successfully installed all necessary dependencies as described in the [Installation Guide](INSTALL.md).
+This usage guide provides instructions on how to use the **dRNASeq** analysis pipeline. It assumes that you have successfully installed all necessary dependencies as described in the [Installation Guide](installation-conda.md).
 
 ---
 
