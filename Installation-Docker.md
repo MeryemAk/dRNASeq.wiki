@@ -10,7 +10,7 @@ sudo systemctl enable docker
 # Verify if docker is running correctly
 sudo systemctl status docker      # --> active (running)
 ```
-<img src="images/docker_status.png" alt="docker status" width="500" style="display:block; margin-left:auto; margin-right:auto;"/>
+<img src="dRNASeq/images/docker_status.png" alt="docker status" width="500" style="display:block; margin-left:auto; margin-right:auto;"/>
 
 2) Clone the Github repository.
 
