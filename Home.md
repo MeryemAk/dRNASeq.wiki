@@ -19,5 +19,5 @@ This GitHub repository contains two ways of executing the pipeline. 1) A fully a
     * **[Standard Operating Procedure for scripts](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-scripts):** Discover practical use cases and step-by-step tutorials demonstrating the scripts.
 
 **Requirements:**  
-    * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.
+    * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.  
     * **[Build Docker images](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker):** A few Docker images need to be built on the system locally.
