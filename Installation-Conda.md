@@ -14,7 +14,7 @@ This guide provides instructions for setting up the necessary environment and to
 Before proceeding with either automated or manual installation, you need to clone the project's GitHub repository to your local machine. This will ensure you have all the necessary files, including the installation scripts and environment configuration.
 
 ```bash
-git clone [https://github.com/MeryemAk/dRNASeq](https://github.com/MeryemAk/dRNASeq)
+git clone https://github.com/MeryemAk/dRNASeq
 cd dRNASeq
 ```
 
