@@ -23,6 +23,7 @@ sudo docker run hello-world
 # Check if Docker is active
 sudo systemctl status docker
 ```
+More [Information](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) about downloading Docker on Ubuntu.
 ![image](https://github.com/user-attachments/assets/a32c6048-c1f7-43ce-97d7-9a7a7bf40ef3)  
 
 2) Clone the Github repository.
