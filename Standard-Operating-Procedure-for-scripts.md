@@ -47,10 +47,13 @@ A new folder called `merged/` will be created under `1.data/`. These contain the
 ```bash
 ./3.qc.sh
 ```  
-> **Error**
-> ```bash
-> ./3.qc.sh: line 29: NanoPlot: command not found
-> pip install Nanopack   # Download Nanopack again
-> ```
-
-A new folder `2.qc` is created, which holds both the NanoPlot reports per sample as well as the NanoComp report. The NanoPlot report is named `[samplename]_NanoPlot-report.html` and the NanoComp report is named `NanoComp-report.html`
+![image](https://github.com/user-attachments/assets/b05c6bb8-c293-4e91-88ed-d0dfc2fe0fb2)  
+A new folder `2.qc` is created, which holds both the NanoPlot reports per sample as well as the NanoComp report. The NanoPlot report is named `[samplename]_NanoPlot-report.html` and the NanoComp report is named `NanoComp-report.html`  
+#### 11. Trimming with Pychopper
+```bash
+./4.pychopper.sh
+```
+The merged reads get trimmed and the output is available in the 3.trimming directory. A small overview is visible in the terminal output, stating how many reads were rescued and how many of them are unusable. A report file is also created showing this information in graphs.
+![image](https://github.com/user-attachments/assets/a58f74fc-dc21-47f6-9669-286fcd70a394)  
+#### 12. Mapping with Minimap2  
+Before mapping, download all reference genomes and move them into the `reference_genomes/` folder, also create an index for all bacterial species you want to investigate. These steps are further explained in [reference genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes).
