@@ -20,4 +20,3 @@ This GitHub repository contains two ways of executing the pipeline. 1) A fully a
 
 **Requirements:**  
     * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.  
-    * **[Build Docker images](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker):** A few Docker images need to be built on the system locally.
