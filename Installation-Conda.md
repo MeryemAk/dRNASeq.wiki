@@ -121,4 +121,9 @@ conda install bioconda::minimap2
 conda install bioconda::samtools
 conda install -c bioconda kraken2
 ```  
+3. Export the Conda environment and remove the prefix.
+```bash
+conda env export > environment.yml
+conda env export | grep -v "^prefix: " > environment.yml
+```
 This comprehensive guide should help users set up your project effectively!
