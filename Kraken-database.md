@@ -15,22 +15,24 @@ cd dRNASeq
 mkdir 7.kraken
 cd 7.kraken
 ```  
+![image](https://github.com/user-attachments/assets/1768eb4d-2f2b-4f1c-bbc3-ed1f09fbf46e)  
 ### 2. Download the Kraken database
 Download the VMGC Kraken dataset inside the newly created `7.kraken` folder. This takes ±8 minutes to download.
 ```bash
 wget --content-disposition https://zenodo.org/records/10457006/files/VMGC_prokaryote_SGB_KrakenDB.tar.gz?download=1
 ```  
+![image](https://github.com/user-attachments/assets/2e5491d0-0f95-46b1-bec0-b8b1bbae82ef)  
 > Note: if the link doesn't work, navigate to [Zenodo](https://zenodo.org/records/10457006) and choose `VMGC_prokaryote_SGB_KrakenDB.tar.gz`
 ### 3. Extract the database
 After downloading, extract the database. This should only take a few minutes.
 ```bash
 tar -xvf VMGC_prokaryote_SGB_KrakenDB.tar.gz
 ```  
+![image](https://github.com/user-attachments/assets/afc3a93d-9d7e-477a-85de-204ae4e9fbe1)  
 ### 4. Structure of the database  
-Check whether the database includes the following files with:
+The database includes the following files:
 ```bash
-ls VMGC_prokaryote_SGB_KrakenDB       # Execute command
-VMGC_prokaryote_SGB_KrakenDB/         # Output
+VMGC_prokaryote_SGB_KrakenDB/
       ├── database150mers.kmer_distrib
       ├── database150mers.kraken
       ├── database.kraken
@@ -50,7 +52,6 @@ VMGC_prokaryote_SGB_KrakenDB/         # Output
           ├── nodes.dmp
           └── prelim_map.txt
 ```  
-
 Additional Notes
 - Make sure you have sufficient storage space before downloading (±2GB).  
 - Ensure a stable internet connection to prevent incomplete downloads.  
