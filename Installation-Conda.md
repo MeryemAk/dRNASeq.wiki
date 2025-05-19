@@ -28,7 +28,21 @@ chmod +x *
 ```bash
 ./1.linuxsetup.sh
 ```
-![image](https://github.com/user-attachments/assets/4fb5f16f-5227-40f8-953d-e515419ad526)   
+![image](https://github.com/user-attachments/assets/4fb5f16f-5227-40f8-953d-e515419ad526) 
+>**Error**
+>```bash
+> error: command 'gcc' failed: No such file or directory
+>```
+> 1. Install GCC and Build Dependencies:
+> ```bash
+> sudo apt install build-essential gcc
+>```
+> 2. Activate Conda env and download mappy
+>```bash
+>conda activate dRNAseq
+>pip install mappy
+>```
+
 **Restart your terminal session to apply the changes!!**
 
 5. Initialize Conda and deactivate the base environment. Check whether Conda was installed.
