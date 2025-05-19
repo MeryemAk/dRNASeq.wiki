@@ -16,19 +16,39 @@ sudo dnf update
 ```  
 2. Navigate to the scripts directory in your terminal.
 ```bash
-cd dRNASeq/scripts
-```
-3. Execute the script:
+cd                    # Navigate to home directory first
+cd dRNASeq/scripts    # Navigate to the scripts directory
+```  
+3. Make sure all scripts are executable within this directory, by typing:
+```bash
+chmod +x *
+```  
+![image](https://github.com/user-attachments/assets/23c2cd1a-42cb-4617-a14e-c540ca7405b6)  
+4. Execute the script:
 ```bash
 ./1.linuxsetup.sh
 ```
+![image](https://github.com/user-attachments/assets/4fb5f16f-5227-40f8-953d-e515419ad526)   
 **Restart your terminal session to apply the changes!!**
 
-> How to use the environment:
+5. Initialize Conda and deactivate the base environment. Check whether Conda was installed.
 ```bash
-conda activate dRNAseq    # Activate the environment
-conda deactivate          # Deactivate the environment
+source ~/miniconda3/bin/activate   # Initialize Conda
+conda deactivate                   # Deactivate base environment
+conda --version                    # Check if Conda was installed properly
+```
+![image](https://github.com/user-attachments/assets/403230fd-84cd-4180-92db-a89bd1b246e2)  
+> How to use the environment:
+>```bash
+>conda activate dRNAseq    # Activate the environment
+>conda deactivate          # Deactivate the environment
+>```  
+
+6. The counting tool bambu is not available through Conda and has to be installed with Docker instead. Execute the **first step** of the [Docker Wiki page](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker) to make sure Docker is available on your local machine, afterwards execute the following command:
+```bash
+sudo docker pull mathiasverbeke/bambu_runner:latest
 ```  
+![image](https://github.com/user-attachments/assets/3c4a0e47-3d34-42f6-a7f1-ef9b31ae0183)   
 ## 2. Manual Installation
 
 This section details the manual steps to install Miniconda and set up the Conda environment.
@@ -95,19 +115,10 @@ conda config --show channels   # Verify channels: bioconda, conda-forge, default
 ```  
 2. Install tools:
 ```bash
-conda install -c bioconda nanopack
+pip install nanopack
 conda install -c nanoporetech -c conda-forge -c bioconda "nanoporetech::pychopper"
 conda install bioconda::minimap2
-conda install -c bioconda samtools
-conda install -c bioconda subread
-```  
-* Resolve `samtools` error (if needed):
-```bash
-conda install python=3.10
-conda install -c bioconda samtools
-```  
-4. Verify installation:
-```bash
-conda list | grep toolname  # Replace 'toolname'
+conda install bioconda::samtools
+conda install -c bioconda kraken2
 ```  
 This comprehensive guide should help users set up your project effectively!
