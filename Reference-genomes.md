@@ -11,13 +11,13 @@ Contents:
 2. The official reference genome is shown with a verified sign next to it, click on the assembly name.
 <img src="https://github.com/user-attachments/assets/884f03df-9e40-42a9-89c9-678546a02fcc" width="500">
 
-3. On the next page click on the `Download` button. A new window will open, here select both the FASTA as GTF file. Click on the `Download` button.
+3. On the next page click on the `Download` button. A new window will open, here select both the FASTA & GTF file. Click on the `Download` button.
 <img src="https://github.com/user-attachments/assets/ffb1cd7f-702c-4286-9145-380b2f6a22da" width="500">
 
-4. A zip file will be downloaded in the `Downloads/` directory of the local machine. Extract the zip file and hit enter on any the following window that opens.
+4. A zip file will be downloaded in the `Downloads/` directory of the local machine. Extract the zip file and hit enter on the following window that opens.
 <img src="https://github.com/user-attachments/assets/40af714f-1c06-44e2-8959-af3ef59404d1" width="500">
 
-5. Dubbel click on the extracted file and follow the path below. This end directory should contain two files: `genomic.gtf` and `GCF_000001405.40_GRCh38.p14_genomic.fna`. 
+5. Double click on the extracted file and follow the path below. This end directory should contain two files: `genomic.gtf` and `GCF_000001405.40_GRCh38.p14_genomic.fna`. 
 ```bash
 ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 ```
@@ -38,11 +38,24 @@ ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 
 6. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this execute the following command:
 ```bash
+# General indexing command
+minimap2 -x map-ont -d <output_index_file> <input_reference_genome>
+* -d → Creates an index
+* <output_index_file> → The .mmi file that stores the indexed genome
+* <input_reference_genome> → The .fna file containing the reference sequences
 
+# In this situation
+minimap2 -x map-ont -d human_ref.mmi human_ref.fna
+```
+This command creates `human_ref.mmi`, which is necessary for mapping. 
+
+7. (Optional) To save space, delete the `fna_files/` and `gff_files/` directories as well as the `.fna` files
+```bash
+rm -rf fna_files/ gff_files/ *.fna
 ```
 
 ## Download reference genome and annotation file for Candida albicans  
-Follow the same steps from [Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens) for Candida albicans or any other species.
+Follow the same steps from [Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens) for Candida albicans or any other fungi.
 
 ## Download reference genome and annotation file for any bacteria 
 1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/). Type `Staphylococcus aureus` (or any other bacteria name) in the search bar and hit the `search` button.  
