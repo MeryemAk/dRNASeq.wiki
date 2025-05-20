@@ -1,14 +1,50 @@
-## Download Reference genomes and annotation files for all species
+# Download Reference genomes and annotation files for all species
 Contents:
 - [Download for Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens)
 - [Download for Candida albicans](#download-reference-genome-and-annotation-file-for-Candida-albicans)
 - [Download for bacteria](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-any-bacteria)
 
-### Download reference genome and annotation file for Homo sapiens
+## Download reference genome and annotation file for Homo sapiens  
+1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/). Type `Homo sapiens` in the search bar and hit the `search` button. 
+<img src="https://github.com/user-attachments/assets/084382f3-c2fc-4bfe-afe4-21f4754ff35c" width="500">
 
-### Download reference genome and annotation file for Candida albicans 
+2. The official reference genome is shown with a verified sign next to it, click on the assembly name.
+<img src="https://github.com/user-attachments/assets/884f03df-9e40-42a9-89c9-678546a02fcc" width="500">
 
-### Download reference genome and annotation file for any bacteria 
+3. On the next page click on the `Download` button. A new window will open, here select both the FASTA as GTF file. Click on the `Download` button.
+<img src="https://github.com/user-attachments/assets/ffb1cd7f-702c-4286-9145-380b2f6a22da" width="500">
+
+4. A zip file will be downloaded in the `Downloads/` directory of the local machine. Extract the zip file and hit enter on any the following window that opens.
+<img src="https://github.com/user-attachments/assets/40af714f-1c06-44e2-8959-af3ef59404d1" width="500">
+
+5. Dubbel click on the extracted file and follow the path below. This end directory should contain two files: `genomic.gtf` and `GCF_000001405.40_GRCh38.p14_genomic.fna`. 
+```bash
+ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
+```
+
+6. Change the names of these two files:
+- `genomic.gtf`--> `human_annotation.gtf`
+- `GCF_000001405.40_GRCh38.p14_genomic.fna` --> `human_ref.fna`  
+![other](https://github.com/user-attachments/assets/7c4c049e-19b9-405c-a7df-0d39c456b715)
+
+5. Move the extracted files to the `reference_genomes` directory in the dRNASeq pipeline.
+<img src="https://github.com/user-attachments/assets/467b6bd4-81c5-41d8-addb-d3b6bc9e7e15" width="500">
+
+>Note:  
+> If files like `Zone.Identifier` show up, just delete those with:
+> ```bash
+> find . -name "*Zone.Identifier" -type f -delete
+>```
+
+6. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this execute the following command:
+```bash
+
+```
+
+## Download reference genome and annotation file for Candida albicans  
+Follow the same steps from [Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens) for Candida albicans or any other species.
+
+## Download reference genome and annotation file for any bacteria 
 1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/). Type `Staphylococcus aureus` (or any other bacteria name) in the search bar and hit the `search` button.  
 <img src="https://github.com/user-attachments/assets/55f6e660-b7ce-4052-9b0d-a12e0f39e18d" width="500">  
 
