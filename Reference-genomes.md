@@ -1,10 +1,14 @@
 ## Download Reference genomes and annotation files for all species
 Contents:
-- [Download for Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes/)
-- [Download for Candida albicans]()
-- [Download for bacteria]()
+- [Download for Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens)
+- [Download for Candida albicans](#download-reference-genome-and-annotation-file-for-Candida-albicans)
+- [Download for bacteria](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-any-bacteria)
 
-### Download reference genome and annotation file for any bacteria:  
+### Download reference genome and annotation file for Homo sapiens
+
+### Download reference genome and annotation file for Candida albicans 
+
+### Download reference genome and annotation file for any bacteria 
 1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/). Type `Staphylococcus aureus` (or any other bacteria name) in the search bar and hit the `search` button.  
 <img src="https://github.com/user-attachments/assets/55f6e660-b7ce-4052-9b0d-a12e0f39e18d" width="500">  
 
