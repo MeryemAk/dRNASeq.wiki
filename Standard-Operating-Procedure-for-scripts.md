@@ -56,4 +56,12 @@ A new folder `2.qc` is created, which holds both the NanoPlot reports per sample
 The merged reads get trimmed and the output is available in the 3.trimming directory. A small overview is visible in the terminal output, stating how many reads were rescued and how many of them are unusable. A report file is also created showing this information in graphs.
 ![image](https://github.com/user-attachments/assets/a58f74fc-dc21-47f6-9669-286fcd70a394)  
 #### 12. Mapping with Minimap2  
-Before mapping, download all reference genomes and move them into the `reference_genomes/` folder, also create an index for all bacterial species you want to investigate. These steps are further explained in [reference genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes).
+
+Before proceeding with mapping, ensure that all reference genomes are downloaded. Detailed instructions can be found in [Reference Genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes), these steps only need to be performed once. Once the reference genome is indexed, it can be reused for all future analyses.  
+
+Navigate to the scripts folder and execute the mapping script:
+```bash
+cd $HOME/dRNASeq/scripts
+./5.mapping
+```
+![image](https://github.com/user-attachments/assets/a20846ff-1f7c-4101-b8f9-df65a4ef6605)
