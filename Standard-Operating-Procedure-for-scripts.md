@@ -118,7 +118,7 @@ dRNASeq2
 │   │   └── sample_3_merged_mapped_human_sorted.bam.bai
 ├── 6.counting/
 ├── 7.kraken/
-│   │   ├── kraken_report.pdf
+│   ├── kraken_report.pdf
 │   └── KBdb/
 ├── reference_genomes/
 │   ├── create_bacteria_index.sh
