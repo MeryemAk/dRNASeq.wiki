@@ -10,8 +10,7 @@ pwd  # Show the current location (=home directory)
 #### 5. Install the [Conda environment](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda).  
 #### 6. Navigate into the dRNASeq folder with:
 ```bash
-cd           # Navigate to the home directory first
-cd dRNASeq   # Navigate to the dRNASeq directory
+cd $HOME/dRNASeq   # Navigate to the dRNASeq directory
 ```  
 #### 7. Activate the Conda environment by typing:
 ```bash
@@ -28,7 +27,7 @@ mv /path/to/data /dRNASeq/1.data/ # Move actual data to 1.data folder
 
 #### 9. Navigate to the scripts folder and run the merge script:
 ```bash
-cd scripts
+cd $HOME/dRNASeq/scripts
 ./2.merge.sh
 ```  
 ![image](https://github.com/user-attachments/assets/bbb35b3a-503c-4d63-9a0e-506991175ac5)  
