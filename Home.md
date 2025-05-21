@@ -1,4 +1,5 @@
-Welcome to the dRNASeq wiki!
+Welcome to the dRNASeq wiki!  
+Clone this wiki with: `git clone https://github.com/MeryemAk/dRNASeq.wiki.git`
 
 ## What is dRNASeq?
 
