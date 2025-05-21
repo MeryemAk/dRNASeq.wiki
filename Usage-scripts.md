@@ -6,11 +6,12 @@ This usage guide provides instructions on how to use the **dRNASeq** analysis pi
 
 The dRNASeq pipeline is designed for the analysis of **Nanopore RNA sequencing data**, with the goal of characterizing both host and microbial gene expression. The pipeline includes the following steps:
 
-1. **Raw Data Processing** – Quality control and trimming of raw Nanopore reads.
-2. **Alignment** – Mapping reads to a reference genome (Homo sapiens, Candida albicans, and selected bacteria).
-3. **Counting** – Gene-level quantification.
-4. **Taxonomic Classification** – Assigning taxonomic labels to unmapped reads.
-5. **Differential Analysis** – Identifying differentially expressed genes (**not yet implemented**).
+1. **Configuration file** - Define settings and parameters for the scripts within this file.  
+2. **Raw Data Processing** – Quality control and trimming of raw Nanopore reads.
+3. **Alignment** – Mapping reads to a reference genome (Homo sapiens, Candida albicans, and selected bacteria).
+4. **Counting** – Gene-level quantification.
+5. **Taxonomic Classification** – Assigning taxonomic labels to unmapped reads.
+6. **Differential Analysis** – Identifying differentially expressed genes (**not yet implemented**).
 
 > **Note**: This usage guide explains how to run the scripts. For detailed parameters and logic, please refer to the [Standard Operating Procedure for scripts](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-scripts)
 
@@ -30,6 +31,8 @@ Change into the directory where the pipeline scripts are located:
 ```bash
 cd /path/to/your/cloned/dRNASeq/scripts      # (Replace `/path/to/your/cloned/dRNASeq/scripts` with the actual path to the repository on your system)
 ```
+
+### 3. Check whether the parameters in the config file are correct. Open the file with notepad (or any other text editor). Change the location of folders and files to their correct location before running the scripts.
 
 ## Running the Pipeline  
 ### Step 1. Merging  
