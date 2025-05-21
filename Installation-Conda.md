@@ -1,11 +1,11 @@
 This guide provides instructions for setting up the necessary environment and tools for your project on a Linux system. It covers both automated and manual installation methods.
 
 ## Table of Contents  
-1.  [Automated Installation](#automated-installation)
-2.  [Manual Installation](#manual-installation)
-    * [Miniconda Installation](#miniconda-installation)
-    * [Conda Environment Setup](#conda-environment-setup)
-3.  [Conda Environment Creation (Detailed)](#conda-environment-creation-detailed)
+1.  [Automated Installation](#1-automated-installation)
+2.  [Manual Installation](#2-manual-installation)
+    * [Miniconda Installation](#21-miniconda-installation)
+    * [Conda Environment Setup](#22-conda-environment-setup)
+3.  [Conda Environment Creation (Detailed)](#3-conda-environment-creation-detailed)
 
 ## 1. Automated Installation
 
