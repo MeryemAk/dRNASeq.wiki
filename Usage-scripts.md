@@ -32,7 +32,8 @@ Change into the directory where the pipeline scripts are located:
 cd /path/to/your/cloned/dRNASeq/scripts      # (Replace `/path/to/your/cloned/dRNASeq/scripts` with the actual path to the repository on your system)
 ```
 
-### 3. Check whether the parameters in the config file are correct. Open the file with notepad (or any other text editor). Change the location of folders and files to their correct location before running the scripts.
+### 3. Check whether the parameters in the config file are correct.  
+Open the configuration file with notepad (or any other text editor). Change the location of folders and files to their correct location before running the scripts.
 
 ## Running the Pipeline  
 ### Step 1. Merging  
