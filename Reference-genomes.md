@@ -98,11 +98,16 @@ chmod +X *                    # Make the script executable
 
 9. Several files are created after the script is done executing.
 - `bacteria_annotation.gff`: annotation files for the selected bacteria, necessary for counting with bambu
-- `bacteria_index.mmi`: reference genomes for the selected bacteria, necessary for mapping with Minimap2. These have been indexed with Minimap2
-- `bacteria_seq.fna`: reference genomes for the selected bacteria in fasta format (not used)
+- `bacteria_index.mmi`: clustered reference genomes for the selected bacteria, necessary for mapping with Minimap2. These have been indexed with Minimap2
+- `bacteria_seq.fna`: reference genomes for the selected bacteria in fasta format (not used for downstream analysis)
+- `bacteria_seq_mmseqs_all_seqs.fasta`: contains all sequences from clusterin process, including duplicates (not used for downstream analysis)
+- `bacteria_seq_mmseqs_cluster.tsv`: provides information on cluster relationships, showing which sequences belong to which cluster
+- `bacteria_seq_mmseqs_rep_seq.fasta`: contains representative sequences from each cluster, this file was used to create `bacteria_index.mmi`
 - `fna_files/`: directory containing all fna files for the selected bacteria.
 - `gff_files/`: directory containing all GFF files for the selected bacteria.
-![image](https://github.com/user-attachments/assets/96921c4a-0795-4926-ae50-9ac9c10a55e9)  
+
+![image](https://github.com/user-attachments/assets/91737028-ee21-4462-a3c6-856d0b001740)
+
 > Note:  
 > To view any file, type: `cat <filename>`  
 > To view the contents of any directory, type: `ls <directory name>`  
