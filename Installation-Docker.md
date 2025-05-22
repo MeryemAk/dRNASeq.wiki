@@ -28,7 +28,7 @@ More [Information](https://docs.docker.com/engine/install/ubuntu/#install-using-
 
 2) Clone the Github repository.
 
-3) Build the Docker images for nanocomp and nanopack.
+3) Build the Docker images.
 ```bash
 # Build Docker image for nanocomp
 # Move into the nanocomp folder
