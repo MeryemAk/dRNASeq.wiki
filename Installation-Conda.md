@@ -130,6 +130,7 @@ conda config --show channels   # Verify channels: bioconda, conda-forge, default
 2. Install tools:
 ```bash
 pip install nanopack
+pip install mmseqs
 conda install -c nanoporetech -c conda-forge -c bioconda "nanoporetech::pychopper"
 conda install bioconda::minimap2
 conda install bioconda::samtools
