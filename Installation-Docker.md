@@ -41,6 +41,9 @@ docker build -t nanocomp:v1 .       # Takes approximately 30 minutes
 cd dRNASeq/nanopack
 # Execute the following command to build the Docker image
 docker build -t nanopack:v1 .       # Takes approximately 45 minutes
+
+# Pull Docker image for bambu
+docker pull mathiasverbeke/bambu_runner:latest
 ```
 
 4) The data to be analyzed must also be placed in the dRNASeq folder. For details on the required input folder structure, refer to the mandatory parameters under [Usage Nextflow](https://github.com/MeryemAk/dRNASeq/wiki/Usage-Nextflow).
