@@ -63,7 +63,7 @@ The mapping process follows a cascading approach. First, reads are aligned to th
 ```
 
 ### Step 5. Counting  
-Counting the genes is performed with the bambu tool. First the Docker image of bambu needs to be built. Run the `6.counting.sh` script.  
+Counting the genes is performed with the bambu tool. First the [Docker image of bambu](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker) needs to be built. Run the `6.counting.sh` script after.  
 ```bash
 ./6.counting.sh
 ```
