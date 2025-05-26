@@ -15,10 +15,12 @@ This GitHub repository contains two ways of executing the pipeline. 1) A fully a
     * **[Standard Operating Procedure for Nextflow](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-Nextflow):** Discover practical use cases and step-by-step tutorials demonstrating the Nextflow script.
 
 **Explore the Documentation for the scripts:**  
+    * **[Standard Operating Procedure for scripts](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-scripts):** Start with the step-by-step tutorials demonstrating the scripts.
     * **[Installation of Conda](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda):** Learn how to install Conda on your system and set up the Conda environment.  
     * **[Usage of scripts](https://github.com/MeryemAk/dRNASeq/wiki/Usage-scripts):** Find detailed instructions and examples on how to run the scripts.  
-    * **[Standard Operating Procedure for scripts](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-scripts):** Discover practical use cases and step-by-step tutorials demonstrating the scripts.
 
 **Requirements:**  
     * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.  
     * **[Reference genomes and annotation files](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes):** Before mapping or counting, the reference genomes and annotation files need to be downloaded.
+    * **[rRNA silva database]():** For the removal of rRNA from the sample, download the silva database
+ 
