@@ -40,19 +40,14 @@ ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 ```bash
 # General indexing command
 minimap2 -x map-ont -d <output_index_file> <input_reference_genome>
-* -d → Creates an index
-* <output_index_file> → The .mmi file that stores the indexed genome
-* <input_reference_genome> → The .fna file containing the reference sequences
+#* -d → Creates an index
+#* <output_index_file> → The .mmi file that stores the indexed genome
+#* <input_reference_genome> → The .fna file containing the reference sequences
 
 # In this situation
 minimap2 -x map-ont -d human_ref.mmi human_ref.fna
 ```
 This command creates `human_ref.mmi`, which is necessary for mapping. 
-
-7. (Optional) To save space, delete the `fna_files/` and `gff_files/` directories as well as the `.fna` files
-```bash
-rm -rf fna_files/ gff_files/ *.fna
-```
 
 ## Download reference genome and annotation file for Candida albicans  
 Follow the same steps from [Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens) for Candida albicans or any other fungi.
@@ -91,22 +86,23 @@ pip install ncbi-genome-download
 
 8. Run the script to download all reference genomes and annotation files.
 ```bash
-chmod +X *                    # Make the script executable
-./create_bacteria_index.sh    # Run the script
+chmod +x create_bacteria_index.sh        # Make the script executable
+./create_bacteria_index.sh               # Run the script
 ```
 <img src="https://github.com/user-attachments/assets/7f027a87-3e73-489c-9a3d-af6afa839b50" width="500">
 
 9. Several files are created after the script is done executing.
-- `bacteria_annotation.gff`: annotation files for the selected bacteria, necessary for counting with bambu
-- `bacteria_index.mmi`: clustered reference genomes for the selected bacteria, necessary for mapping with Minimap2. These have been indexed with Minimap2
-- `bacteria_seq.fna`: reference genomes for the selected bacteria in fasta format (not used for downstream analysis)
-- `bacteria_seq_mmseqs_all_seqs.fasta`: contains all sequences from clusterin process, including duplicates (not used for downstream analysis)
+- `bacteria_annotation.gtf`: annotation files for the selected bacteria, necessary for counting with bambu
+- `bacteria_index.mmi`: clustered and indexed reference genomes for the selected bacteria, necessary for mapping with Minimap2
+- `bacteria_seq.fna`: reference genomes for the selected bacteria in fasta format, necessary for counting with bambu
+- `bacteria_seq_mmseqs_all_seqs.fasta`: contains all sequences from clustering process, including duplicates (not used for downstream analysis)
 - `bacteria_seq_mmseqs_cluster.tsv`: provides information on cluster relationships, showing which sequences belong to which cluster
 - `bacteria_seq_mmseqs_rep_seq.fasta`: contains representative sequences from each cluster, this file was used to create `bacteria_index.mmi`
 - `fna_files/`: directory containing all fna files for the selected bacteria.
-- `gff_files/`: directory containing all GFF files for the selected bacteria.
+- `gff_files/`: directory containing all gff files for the selected bacteria.
+- `gtf_files/`: directory containing all gtf files for the selected bacteria.
 
-![image](https://github.com/user-attachments/assets/91737028-ee21-4462-a3c6-856d0b001740)
+![image](https://github.com/user-attachments/assets/ccf0b928-cba3-4db7-9efb-8f6e68bfefb3)
 
 > Note:  
 > To view any file, type: `cat <filename>`  
