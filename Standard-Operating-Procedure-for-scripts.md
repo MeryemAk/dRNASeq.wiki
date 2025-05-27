@@ -113,63 +113,101 @@ dRNASeq2
 │   │   ├── sample_3_2.fastq
 │   │   └── sample_3_3.fastq
 │   └── merged/
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_1_filtered.fastq
-│   │   ├── sample_2_merged.fastq
-│   │   └── sample_3_merged.fastq
+│   │   ├── (sample-name)_merged.fastq
+│   │   ├── (sample-name)_merged.fastq
+│   │   └── (sample-name)_merged.fastq
 ├── 2.filter_rRNA/
-│   ├── sample_1_merged_NanoPlot-report.HTML
-│   ├── sample_2_merged_NanoPlot-report.HTML
-│   └── sample_3_merged_NanoPlot-report.HTML
-├── 2.qc/
-│   ├── Nanocomp-report.HTML
-│   ├── sample_1_merged_NanoPlot-report.HTML
-│   ├── sample_2_merged_NanoPlot-report.HTML
-│   └── sample_3_merged_NanoPlot-report.HTML
+│   ├── (sample-name)_filtered.fastq
+│   ├── (sample-name)_filtered.fastq
+│   └── (sample-name)_merged.fastq
 ├── 3.trimming/
-│   ├── sample_1_merged_trimmed.fastq
-│   ├── sample_2_merged_trimmed.fastq
-│   └── sample_3_merged_trimmed.fastq
+│   ├── pychopper.tsv
+│   ├── pychopper_report.pdf
+│   ├── (sample-name)_filtered_trimmed.fastq 
+│   ├── (sample-name)_filtered_trimmed.fastq 
+│   └── (sample-name)_filtered_trimmed.fastq 
+├── 4.qc/
+│   ├── Nanocomp-report.HTML
+│   ├── (sample-name)_filtered_trimmed_NanoPlot-report.html
+│   ├── (sample-name)_filtered_trimmed_NanoPlot-report.html
+│   └── (sample-name)_filtered_trimmed_NanoPlot-report.html
 ├── 5.mapping/
-│   ├── sample_1/
-│   │   ├── sample_1_merged_human.sam
-│   │   ├── sample_1_merged_human_unmapped.fastq
-│   │   ├── sample_1_merged_mapped_human_sorted.bam
-│   │   └── sample_1_merged_mapped_human_sorted.bam.bai
-│   ├── sample_2/
-│   │   ├── sample_2_merged_human.sam
-│   │   ├── sample_2_merged_human_unmapped.fastq
-│   │   ├── sample_2_merged_mapped_human_sorted.bam
-│   │   └── sample_2_merged_mapped_human_sorted.bam.bai
-│   └── sample_3/
-│   │   ├── sample_3_merged_human.sam
-│   │   ├── sample_3_merged_human_unmapped.fastq
-│   │   ├── sample_3_merged_mapped_human_sorted.bam
-│   │   └── sample_3_merged_mapped_human_sorted.bam.bai
+│   ├── (sample-name)_filtered_trimmed/
+│   │   │── (sample-name)_filtered_trimmed_bacteria.sam  
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_candida.sam  
+│   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_human.sam  
+│   │   │── (sample-name)_filtered_trimmed_human_unmapped.fastq   
+│   │   │── (sample-name)_filtered_trimmed_mapped_human_sorted.bam  
+│   │   └── (sample-name)_filtered_trimmed_mapped_human_sorted.bam.bai 
+│   ├── (sample-name)_filtered_trimmed/
+│   │   │── (sample-name)_filtered_trimmed_bacteria.sam  
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_candida.sam  
+│   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_human.sam  
+│   │   │── (sample-name)_filtered_trimmed_human_unmapped.fastq   
+│   │   │── (sample-name)_filtered_trimmed_mapped_human_sorted.bam  
+│   │   └── (sample-name)_filtered_trimmed_mapped_human_sorted.bam.bai 
+│   └── (sample-name)_filtered_trimmed/
+│   │   │── (sample-name)_filtered_trimmed_bacteria.sam  
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_candida.sam  
+│   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
+│   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam.bai 
+│   │   │── (sample-name)_filtered_trimmed_human.sam  
+│   │   │── (sample-name)_filtered_trimmed_human_unmapped.fastq   
+│   │   │── (sample-name)_filtered_trimmed_mapped_human_sorted.bam  
+│   │   └── (sample-name)_filtered_trimmed_mapped_human_sorted.bam.bai 
 ├── 6.counting/
+│   ├── (sample-name)_filtered_trimmed/
+│   ├── (sample-name)_filtered_trimmed/
+│   └── (sample-name)_filtered_trimmed/
 ├── 7.kraken/
-│   ├── kraken_report.pdf
-│   └── KBdb/
+│   ├── VMGC_prokaryote_SGB_KrakenDB/
+│   └── 
 ├── reference_genomes/
-│   ├── create_bacteria_index.sh
-│   ├── bacteria_annotation.gff
-│   ├── bacteria_index.mmi
-│   ├── candida_annotation.gtf
-│   ├── candida_ref.mmi
-│   ├── human_annotation.gtf
-│   └── human_ref.mmi
+│   │── SILVA_138.2_LSURef_NR99_tax_silva.fasta  
+│   │── SILVA_138.2_SSURef_NR99_tax_silva.fasta  
+│   │── bacteria_annotation.gtf  
+│   │── bacteria_index.mmi  
+│   │── bacteria_seq.fna  
+│   │── bacteria_seq_mmseqs_all_seqs.fasta  
+│   │── bacteria_seq_mmseqs_cluster.tsv  
+│   │── bacteria_seq_mmseqs_rep_seq.fasta  
+│   │── candida_annotation.gtf  
+│   │── candida_ref.fna  
+│   │── candida_ref.mmi  
+│   │── create_bacteria_index.sh  
+│   │── human_annotation.gtf  
+│   │── human_ref.fna  
+│   │── human_ref.mmi  
+│   │── rRNA_database.fasta  
+│   │── rRNA_database.mmi  
+│   │── fna_files/  
+│   │── gff_files/  
+│   └── gtf_files/  
 ├── scripts/
-│	├── 1.linuxsetup.sh
-│  	├── 2.merge.sh
-│  	├── 3.qc.sh
-│  	├── 4.pychopper.sh
-│  	├── 5.mapping.py
-│  	├── 6.counting.sh
-│ 	└── 7.kraken.sh
+│   ├── 1.linuxsetup.sh
+│   ├── 2.merge.sh
+│   ├── 3.filter_rRNA.sh
+│   ├── 4.pychopper.sh
+│   ├── 5.qc.sh
+│   ├── 6.mapping.py
+│   ├── 7.counting.sh
+│   ├── 8.kraken.sh
+│   ├── config.conf
+│   └── run_all.sh
 ```
