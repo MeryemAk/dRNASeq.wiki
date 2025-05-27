@@ -97,6 +97,19 @@ The final step within the pipeline is creating the count tables. These are gener
 ./7.counting.sh
 ```
 
+#### 16. (Optional) Taxonomic classification
+To find out which unmapped reads were left over from the mapping step, the taxonomic classification can be performed. This uses the VMGC database and loops over unmapped reads to find the species that were not included in the reference mapping library.
+```bash
+./8.kraken.sh
+```
+![image](https://github.com/user-attachments/assets/b8cfecf5-71c7-454a-a77c-ccc86b3deccb)
+
+Following output is generated after executing the script:
+* `(sample-name)_filtered_trimmed_classified.fastq`: Contains reads that Kraken successfully classified
+* `(sample-name)_filtered_trimmed_output.txt`: Summary of classification results, including taxonomic assignments for each read
+* `(sample-name)_filtered_trimmed_report.txt`: A structured report detailing the taxonomic breakdown of the sample, including confidence scores and abundance statistics
+* `(sample-name)_filtered_trimmed_unclassified.fastq`: Contains reads that Kraken couldn't assign to a known taxonomy
+
 ## Output
 ```bash
 dRNASeq2
@@ -177,7 +190,22 @@ dRNASeq2
 │   └── (sample-name)_filtered_trimmed/
 ├── 7.kraken/
 │   ├── VMGC_prokaryote_SGB_KrakenDB/
-│   └── 
+│   ├── VMGC_prokaryote_SGB_KrakenDB.tar.gz
+│   ├── (sample-name)_filtered_trimmed/
+│   │   ├── (sample-name)_filtered_trimmed_classified.fastq 
+│   │   ├── (sample-name)_filtered_trimmed_output.txt  
+│   │   ├── (sample-name)_filtered_trimmed_report.txt  
+│   │   └── (sample-name)_filtered_trimmed_unclassified.fastq
+│   ├── (sample-name)_filtered_trimmed/
+│   │   ├── (sample-name)_filtered_trimmed_classified.fastq 
+│   │   ├── (sample-name)_filtered_trimmed_output.txt  
+│   │   ├── (sample-name)_filtered_trimmed_report.txt  
+│   │   └── (sample-name)_filtered_trimmed_unclassified.fastq
+│   └── (sample-name)_filtered_trimmed/
+│   │   ├── (sample-name)_filtered_trimmed_classified.fastq 
+│   │   ├── (sample-name)_filtered_trimmed_output.txt  
+│   │   ├── (sample-name)_filtered_trimmed_report.txt  
+│   │   └── (sample-name)_filtered_trimmed_unclassified.fastq
 ├── reference_genomes/
 │   │── SILVA_138.2_LSURef_NR99_tax_silva.fasta  
 │   │── SILVA_138.2_SSURef_NR99_tax_silva.fasta  
