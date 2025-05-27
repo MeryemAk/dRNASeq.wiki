@@ -13,6 +13,35 @@ Main datasets:
 
 The SSU Ref NR 99 and LSU Ref NR 99 datasets will be used to filter rRNA sequences from the FASTQ files through mapping with minimap2.
 
+### Download through Linux terminal:
+#### Step 1: Navigate to the `reference_genomes/` folder and download the zipped fasta files.
+```bash
+cd $HOME/dRNASeq/reference_genomes/
+wget https://www.arb-silva.de/fileadmin/silva_databases/release_138_2/Exports/SILVA_138.2_LSURef_NR99_tax_silva.fasta.gz  
+wget https://www.arb-silva.de/fileadmin/silva_databases/release_138_2/Exports/SILVA_138.2_SSURef_NR99_tax_silva.fasta.gz           
+```
+<img src="https://github.com/user-attachments/assets/164a72aa-bb20-43d2-9fc4-c9fe37c46db4" width="500">
+
+#### Step 2: Unzip the fasta.gz files
+```bash
+gunzip SILVA_138.2_*
+```
+
+#### Step 3: Concatenate both files into one big file and call it `rRNA_database.fasta`
+```bash
+cat SILVA_138.2_* > rRNA_database.fasta
+```
+
+#### Step 4: Activate the Conda environment (if not active already), and index the `rRNA_database.fasta` file with minimap2.
+```
+conda activate dRNAseq
+minimap2 -x map-ont -d rRNA_database.mmi rRNA_database.fasta
+```
+<img src="https://github.com/user-attachments/assets/f8505679-c6d8-4206-85cc-2ad44473af23" width="500">
+
+***
+
+### Download through the silva website:  
 #### Step 1: Go to the silva website and click on `File archive`.  
 <img src="https://github.com/user-attachments/assets/a66d6153-46b7-4e11-8878-5b9c92e920aa" width="500">
 
@@ -33,7 +62,7 @@ ls
 <img src="https://github.com/user-attachments/assets/88572f2a-a4b5-4f0a-9cac-8515bd4506d0" width="500">  
 
 #### Step 6: Unzip both files with:
-```
+```bash
 gunzip SILVA_138.2_*
 ```
 Now the same files appear but with only a `.fasta` extension.  
@@ -41,7 +70,7 @@ Now the same files appear but with only a `.fasta` extension.
 
 #### Step 7: Concatenate both files into one big file and call it `rRNA_database.fasta`
 ```bash
-cat SILVA_138.2_* > rRNA_database.fata
+cat SILVA_138.2_* > rRNA_database.fasta
 ```
 
 #### Step 8: Activate the Conda environment (if not active already), and index the `rRNA_database.fasta` file with minimap2.
