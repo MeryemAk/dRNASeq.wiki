@@ -16,8 +16,7 @@ sudo dnf update
 ```  
 2. Navigate to the scripts directory in your terminal.
 ```bash
-cd                    # Navigate to home directory first
-cd dRNASeq/scripts    # Navigate to the scripts directory
+cd $HOME/dRNASeq/scripts
 ```  
 3. Make sure all scripts are executable within this directory, by typing:
 ```bash
