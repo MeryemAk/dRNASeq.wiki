@@ -1,5 +1,6 @@
 Welcome to the dRNASeq wiki!  
-Clone this wiki with: `git clone https://github.com/MeryemAk/dRNASeq.wiki.git`
+Clone this wiki with: `git clone https://github.com/MeryemAk/dRNASeq.wiki.git`  
+Questions: meryem191101@gmail.com
 
 ## What is dRNASeq?
 
