@@ -76,3 +76,4 @@ The workflow concludes with taxonomic classification performed by Kraken2, where
 ```
 
 ### Step 9. Differential gene expression analysis in R (not yet implemented).
+https://rnnh.github.io/bioinfo-notebook/docs/DE_analysis_edgeR_script.html
