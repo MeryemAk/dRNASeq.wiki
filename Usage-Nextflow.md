@@ -1,3 +1,7 @@
+Not finalised!
+
+***
+
 ```bash
 nextflow run main.nf --in_dir PATH --out_dir PATH
                          [--barcodes]
