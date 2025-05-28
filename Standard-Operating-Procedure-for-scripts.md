@@ -82,7 +82,7 @@ The output is given per sample in a subdirectory. These directories contain the 
 * `(sample-name)_filtered_trimmed_bacteria_unmapped.fastq`: unmapped reads to bacterial genomes, used for Kraken2 taxonomic classification  
 * `(sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam`: sorted mapped reads to bacterial genomes  
 * `(sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai`: sorted & indexed mapped reads to bacterial genomes 
-* `(sample-name)filtered_trimmed_bacteria_unmapped_counts.txt`: text file showing counts of which sequences are unmapped  
+* `(sample-name)_filtered_trimmed_bacteria_unmapped_counts.txt`: text file showing counts of which sequences are unmapped  
 * `(sample-name)_filtered_trimmed_candida.sam`: mapped reads to Candida albicans  
 * `(sample-name)_filtered_trimmed_candida_unmapped.fastq`: unmapped reads to Candida albicans, not used for downstream analysis  
 * `(sample-name)_filtered_trimmed_mapped_candida_sorted.bam`: sorted mapped reads to Candida albicans  
@@ -145,7 +145,7 @@ dRNASeq2
 ├── 2.filter_rRNA/
 │   ├── (sample-name)_filtered.fastq
 │   ├── (sample-name)_filtered.fastq
-│   └── (sample-name)_merged.fastq
+│   └── (sample-name)_filtered.fastq
 ├── 3.trimming/
 │   ├── pychopper.tsv
 │   ├── pychopper_report.pdf
@@ -163,7 +163,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
-│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
@@ -177,7 +177,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
-│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
@@ -191,7 +191,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
-│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
+│   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
