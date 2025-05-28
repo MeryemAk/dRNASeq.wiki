@@ -1,10 +1,6 @@
-This usage guide provides instructions on how to use the **dRNASeq** analysis pipeline. It assumes that you have successfully installed all necessary dependencies as described in the [Installation Guide](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda).
-
----
-
 ## Pipeline Overview
 
-The dRNASeq pipeline is designed for the analysis of **Nanopore RNA sequencing data**, with the goal of characterizing both host and microbial gene expression. The pipeline includes the following steps:
+The dRNASeq pipeline is designed for the analysis of **Nanopore RNA sequencing data**, with the goal of characterizing both host and microbial gene expression for diagnostic markers. The pipeline includes the following steps:
 
 1. **Configuration file** - Define settings and parameters for the scripts within this file.  
 2. **Raw Data Processing** – Merging FASTQ files and filtering rRNA
