@@ -27,7 +27,7 @@ ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 - `GCF_000001405.40_GRCh38.p14_genomic.fna` --> `human_ref.fna`  
 ![other](https://github.com/user-attachments/assets/7c4c049e-19b9-405c-a7df-0d39c456b715)
 
-5. Move the extracted files to the `reference_genomes` directory in the dRNASeq pipeline.
+7. Move the extracted files to the `reference_genomes` directory in the dRNASeq pipeline.
 <img src="https://github.com/user-attachments/assets/467b6bd4-81c5-41d8-addb-d3b6bc9e7e15" width="500">
 
 >Note:  
@@ -36,7 +36,7 @@ ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 > find . -name "*Zone.Identifier" -type f -delete
 >```
 
-6. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this execute the following command:
+8. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this execute the following command:
 ```bash
 # General indexing command
 minimap2 -x map-ont -d <output_index_file> <input_reference_genome>
