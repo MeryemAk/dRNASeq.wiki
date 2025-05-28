@@ -2,10 +2,10 @@ This guide provides instructions for setting up the necessary environment and to
 
 ## Table of Contents  
 1.  [Automated Installation](#1-automated-installation)
-2.  [Manual Installation](#2-manual-installation)
+2.  [Manual Installation](#2-manual-installation) - Only necessary if automated installation fails
     * [Miniconda Installation](#21-miniconda-installation)
     * [Conda Environment Setup](#22-conda-environment-setup)
-3.  [Conda Environment Creation (Detailed)](#3-conda-environment-creation-detailed)
+3.  [Conda Environment Creation (Detailed)](#3-conda-environment-creation-detailed) -  Detailed explanation of how Conda environment is created (not necessary for installtation)
 
 ## 1. Automated Installation
 
