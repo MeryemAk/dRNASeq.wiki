@@ -22,5 +22,5 @@ This GitHub repository contains two ways of executing the pipeline. 1) A fully a
 **Requirements:**  
     * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.  
     * **[Reference genomes and annotation files](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes):** Before mapping or counting, the reference genomes and annotation files need to be downloaded.  
-    * **[rRNA silva database]():** For the removal of rRNA from the sample, download the silva database
+    * **[rRNA silva database](https://github.com/MeryemAk/dRNASeq/wiki/Silva-database):** For the removal of rRNA from the sample, download the silva database
  
