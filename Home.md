@@ -18,7 +18,7 @@ This GitHub repository contains two ways of executing the pipeline. 1) A fully a
 **Explore the Documentation for the scripts:**  
     * **[Standard Operating Procedure for scripts](https://github.com/MeryemAk/dRNASeq/wiki/Standard-Operating-Procedure-for-scripts):** Start with the step-by-step tutorials demonstrating the scripts.  
     * **[Installation of Conda](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda):** Learn how to install Conda on your system and set up the Conda environment.  
-    * **[Usage of scripts](https://github.com/MeryemAk/dRNASeq/wiki/Usage-scripts):** Find detailed instructions and examples on how to run the scripts.  
+    * **[Usage of scripts](https://github.com/MeryemAk/dRNASeq/wiki/Usage-scripts):** Find detailed instructions about the scripts.  
 
 **Requirements:**  
     * **[Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database):** Before running the script, download the Kraken database.  
