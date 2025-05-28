@@ -113,6 +113,16 @@ Following output is generated after executing the script:
 * `(sample-name)_filtered_trimmed_report.txt`: A structured report detailing the taxonomic breakdown of the sample, including confidence scores and abundance statistics
 * `(sample-name)_filtered_trimmed_unclassified.fastq`: Contains reads that Kraken couldn't assign to a known taxonomy
 
+
+***
+
+The scripts can run automatically with the `run_all.sh` script. Simply navigate to the scripts folder and execute the script (not tested yet!).
+```bash
+./run_all.sh
+```
+
+***
+
 ## Output
 ```bash
 dRNASeq2
@@ -153,6 +163,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
@@ -166,6 +177,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
@@ -179,6 +191,7 @@ dRNASeq2
 │   │   │── (sample-name)_filtered_trimmed_bacteria_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam  
 │   │   │── (sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai 
+│   │   │── (sample-name)filtered_trimmed_bacteria_unmapped_counts.txt
 │   │   │── (sample-name)_filtered_trimmed_candida.sam  
 │   │   │── (sample-name)_filtered_trimmed_candida_unmapped.fastq  
 │   │   │── (sample-name)_filtered_trimmed_mapped_candida_sorted.bam  
