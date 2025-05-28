@@ -68,7 +68,7 @@ A new folder `4.qc` is created, which holds both the NanoPlot reports per sample
 
 #### 14. Mapping with Minimap2  
 
-Before proceeding with mapping, ensure that all reference genomes are downloaded. Detailed instructions can be found in [Reference Genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes), these steps only need to be performed once. Once the reference genome is indexed, it can be reused for all future analyses.  
+Before proceeding with mapping, ensure that all reference genomes are downloaded. Detailed instructions can be found in [Reference Genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes), these steps only need to be performed once. Once the reference genome is indexed, it can be reused for all future analyses. The mapping step will also count the unmapped reads to get a better idea of which sequences are still present in the data.    
 
 Navigate to the scripts folder and execute the mapping script:
 ```bash
@@ -81,7 +81,8 @@ The output is given per sample in a subdirectory. These directories contain the 
 * `(sample-name)_filtered_trimmed_bacteria.sam`: mapped reads to bacterial genomes  
 * `(sample-name)_filtered_trimmed_bacteria_unmapped.fastq`: unmapped reads to bacterial genomes, used for Kraken2 taxonomic classification  
 * `(sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam`: sorted mapped reads to bacterial genomes  
-* `(sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai`: sorted & indexed mapped reads to bacterial genomes  
+* `(sample-name)_filtered_trimmed_mapped_bacteria_sorted.bam.bai`: sorted & indexed mapped reads to bacterial genomes 
+* `(sample-name)filtered_trimmed_bacteria_unmapped_counts.txt`: text file showing counts of which sequences are unmapped  
 * `(sample-name)_filtered_trimmed_candida.sam`: mapped reads to Candida albicans  
 * `(sample-name)_filtered_trimmed_candida_unmapped.fastq`: unmapped reads to Candida albicans, not used for downstream analysis  
 * `(sample-name)_filtered_trimmed_mapped_candida_sorted.bam`: sorted mapped reads to Candida albicans  
