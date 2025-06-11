@@ -7,11 +7,10 @@ The **Vaginal Microbiome Genome Collection (VMGC)** is a comprehensive reference
 - **Dataset Download**: [Zenodo Record](https://zenodo.org/records/10457006)  
 
 ## Get started  
-### 1. Clone the GitHub repository 
-Clone the GitHub repository and move into the dRNASeq directory. In the dRNASeq directory, create a new directory called `7.kraken` and move into the folder.  
+### 1. Create a kraken directory  
+Move into the dRNASeq directory and create a new directory called `7.kraken`, move into the folder.  
 ```bash
-git clone https://github.com/MeryemAk/dRNASeq
-cd dRNASeq
+cd $HOME/dRNASeq
 mkdir 7.kraken
 cd 7.kraken
 ```  
