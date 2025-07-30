@@ -17,13 +17,8 @@ sudo apt update
 2. Navigate to the scripts directory in your terminal.
 ```bash
 cd $HOME/dRNASeq/scripts
-```  
-3. Make sure all scripts are executable within this directory, by typing:
-```bash
-chmod +x *
-```  
-![image](https://github.com/user-attachments/assets/23c2cd1a-42cb-4617-a14e-c540ca7405b6)  
-4. Execute the script:
+```    
+3. Execute the script:
 ```bash
 ./1.linuxsetup.sh
 ```
@@ -44,7 +39,7 @@ chmod +x *
 
 **Restart your terminal session to apply the changes!!**
 
-5. Initialize Conda and deactivate the base environment. Check whether Conda was installed.
+4. Initialize Conda and deactivate the base environment. Check whether Conda was installed.
 ```bash
 source ~/miniconda3/bin/activate   # Initialize Conda
 conda deactivate                   # Deactivate base environment
@@ -57,7 +52,7 @@ conda --version                    # Check if Conda was installed properly
 >conda deactivate          # Deactivate the environment
 >```  
 
-6. The counting tool bambu is not available through Conda and has to be installed with Docker instead. Execute the **first step** of the [Docker Wiki page](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker) to make sure Docker is available on your local machine, afterwards execute the following command:
+5. The counting tool bambu is not available through Conda and has to be installed with Docker instead. Execute the **first step** of the [Docker Wiki page](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker) to make sure Docker is available on your local machine, afterwards execute the following command:
 ```bash
 sudo docker pull mathiasverbeke/bambu_runner:latest
 ```  
