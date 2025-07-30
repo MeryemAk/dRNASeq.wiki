@@ -42,17 +42,17 @@ rRNA is filtered from the samples with minimap2 using the silva database. After 
 ```
 
 ### Step 3. Trimming  
-Pychopper is a tool developed by Oxford Nanopore Technologies (ONT) to process cDNA reads from ONT-sequencing ​[2]​. It is used to identify full-length cDNA reads by detecting primer sequences which were added during library prep. This helps to determine whether a read represents a full-length cDNA molecule. Pychopper also orients reads so that they ‘re all in the correct direction (5’ --> 3’). This way, all sequences are consistently aligned for downstream analysis. 
+Pychopper is a tool developed by Oxford Nanopore Technologies (ONT) to process cDNA reads from ONT-sequencing . It is used to identify full-length cDNA reads by detecting primer sequences which were added during library prep. This helps to determine whether a read represents a full-length cDNA molecule. Pychopper also orients reads so that they ‘re all in the correct direction (5’ --> 3’). This way, all sequences are consistently aligned for downstream analysis. 
 ```bash
 ./4.pychoper.sh
 ```  
-(Optional: Re-run `3.qc.sh` after trimming to assess post-trimming quality. Back up the original QC reports before rerunning the script, as they will be overwritten!)
  
 ### Step 4. Quality control (QC)
 Perform QC on the trimmed FASTQ files. This script uses the Nanopack tools NanoPlot and NanoComp. NanoPlot makes reports for each individual sample, while NanoComp compares all samples within the same run with eachother.  
 ```bash
 ./5.qc.sh
 ```
+(Optional: Re-run `5.qc.sh` after trimming to assess post-trimming quality. Back up the original QC reports before rerunning the script, as they will be overwritten!)
 
 ### Step 5. Reference mapping library
 A bacterial reference library was established using a list of organisms (see table), ensuring representation of relevant vaginal bacterial species. Reference genomes and annotation files for these organisms were retrieved from NCBI genome, and bacterial sequences were clustered with MMSeqs2 (sequence identity 95%) to optimize alignment efficiency. Indexed databases were generated using the default parameters in minimap2 to facilitate mapping. To create this bacterial reference library run the `create_bacteria_index.sh` script within the `reference_genomes/` directory.
