@@ -1,31 +1,52 @@
 #### 1. start up computer in the lab an log in.  
+
 #### 2. Open Command Prompt, type ubuntu and press enter. A welcome message will appear and the ubuntu account is activated, showing the LBR account as follows: been850@LBR 
+
 #### 3. Move to the home directory with:
 ```bash
 cd
 pwd  # Show the current location (=home directory)
 ```  
 ![image](https://github.com/user-attachments/assets/57f6aceb-abf1-4780-9721-10e5d6a2e66f)
-#### 4. Download the [Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database) first.  
-#### 5. Install the [Conda environment](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda).  
-#### 6. Navigate into the dRNASeq folder with:
+
+#### 4. Clone the Github repository
+```bash
+git clone https://github.com/MeryemAk/dRNASeq
+```  
+
+#### 5. Navigate to the scripts directory and make sure all scripts are executable.
+```bash
+cd $HOME/dRNASeq/scripts      # Move to the scripts directory
+chmod +x *                    # Make scripts executable
+```  
+<img width="732" height="247" alt="image" src="https://github.com/user-attachments/assets/8b7ae186-58eb-49aa-aa55-0b28f6018ff0" />
+
+#### 6. Download the [Kraken database](https://github.com/MeryemAk/dRNASeq/wiki/Kraken-database) first. 
+> Execute this step every time the Github repository is cloned.
+
+#### 7. Install the [Conda environment](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Conda).
+> Repeat this step when the tools within the Conda environment change.
+
+#### 8. Navigate into the dRNASeq folder with:
 ```bash
 cd $HOME/dRNASeq   # Navigate to the dRNASeq directory
-```  
-#### 7. Activate the Conda environment by typing:
+``` 
+
+#### 9. Activate the Conda environment by typing:
 ```bash
 conda activate dRNAseq
 ```
 When activated, (dRNAseq) should appear before the account name.  
 ![image](https://github.com/user-attachments/assets/4beac9f5-736f-40ce-ae73-27840ce1df06)  
-#### 8. Remove the test data from the 1.data folder and move the actual data within this folder:
+
+#### 10. Remove the test data from the 1.data folder and move the actual data within this folder:
 ```bash
 rm -rf 1.data/                    # Remove test data
 mv /path/to/data /dRNASeq/1.data/ # Move actual data to 1.data folder
 ```  
 > Note: this SOP continues with the test-data.
 
-#### 9. Navigate to the scripts folder and run the merge script:
+#### 11. Navigate to the scripts folder and run the merge script:
 ```bash
 cd $HOME/dRNASeq/scripts
 ./2.merge.sh
@@ -42,9 +63,10 @@ cd $HOME/dRNASeq/scripts
 >```
 A new folder called `merged/` will be created under `1.data/`. These contain the merged fastq files for every barcode.
 
-#### 10. Download the [silva database](https://github.com/MeryemAk/dRNASeq/wiki/Silva-database).
+#### 12. Download the [silva database](https://github.com/MeryemAk/dRNASeq/wiki/Silva-database).
+> Execute this step every time the Github repository is cloned. 
 
-#### 11. Filter rRNA from samples
+#### 13. Filter rRNA from samples
 Run the `3.filter_rRNA.sh` script. This will map the sample to the silva database created in the last step. Afterwards all unmapped reads are used for downstream analysis.
 ```bash
 cd $HOME/dRNASeq/scripts    # Navigate to the scripts directory
@@ -52,21 +74,21 @@ cd $HOME/dRNASeq/scripts    # Navigate to the scripts directory
 ```
 ![image](https://github.com/user-attachments/assets/1bc8ed3f-9025-4f9f-9bcc-8f1dbfa41fa0)
 
-#### 12. Trimming with Pychopper
+#### 14. Trimming with Pychopper
 ```bash
 ./4.pychopper.sh
 ```
 The filtered reads get trimmed and the output is available in the 3.trimming directory. A small overview is visible in the terminal output, stating how many reads were rescued and how many of them are unusable. A report file is also created showing this information in graphs.
 ![image](https://github.com/user-attachments/assets/b30d4392-4315-45ae-aed5-d567268a0295)
 
-#### 13. Run QC with NanoPack
+#### 15. Run QC with NanoPack
 ```bash
 ./5.qc.sh
 ```  
 ![image](https://github.com/user-attachments/assets/b05c6bb8-c293-4e91-88ed-d0dfc2fe0fb2)  
 A new folder `4.qc` is created, which holds both the NanoPlot reports per sample as well as the NanoComp report. The NanoPlot report is named `[samplename]_NanoPlot-report.html` and the NanoComp report is named `NanoComp-report.html`  
 
-#### 14. Mapping with Minimap2  
+#### 16. Mapping with Minimap2  
 
 Before proceeding with mapping, ensure that all reference genomes are downloaded. Detailed instructions can be found in [Reference Genomes](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes), these steps only need to be performed once. Once the reference genome is indexed, it can be reused for all future analyses. The mapping step will also count the unmapped reads to get a better idea of which sequences are still present in the data.    
 
@@ -92,7 +114,7 @@ The output is given per sample in a subdirectory. These directories contain the 
 * `(sample-name)_filtered_trimmed_mapped_human_sorted.bam`: sorted mapped reads to Homo sapiens  
 * `(sample-name)_filtered_trimmed_mapped_human_sorted.bam.bai`: sorted & indexed mapped reads to Homo sapiens  
 
-#### 15. Quantification with bambu  
+#### 17. Quantification with bambu  
 The final step within the pipeline is creating the count tables. These are generated by executing the `7.counting.sh` script. Before executing the script, make sure Docker is installed on your system by following the [Docker installation](https://github.com/MeryemAk/dRNASeq/wiki/Installation-Docker) step 1.  
 Build the bambu docker image by typing: `docker pull mathiasverbeke/bambu_runner:latest`
 ![image](https://github.com/user-attachments/assets/8dde644f-525a-45cc-872f-cb0e33b47441)  
@@ -100,7 +122,7 @@ Build the bambu docker image by typing: `docker pull mathiasverbeke/bambu_runner
 ./7.counting.sh
 ```
 
-#### 16. (Optional) Taxonomic classification
+#### 18. (Optional) Taxonomic classification
 To find out which unmapped reads were left over from the mapping step, the taxonomic classification can be performed. This uses the VMGC database and loops over unmapped reads to find the species that were not included in the reference mapping library.
 ```bash
 ./8.kraken.sh
@@ -113,6 +135,7 @@ Following output is generated after executing the script:
 * `(sample-name)_filtered_trimmed_report.txt`: A structured report detailing the taxonomic breakdown of the sample, including confidence scores and abundance statistics
 * `(sample-name)_filtered_trimmed_unclassified.fastq`: Contains reads that Kraken couldn't assign to a known taxonomy
 
+#### 19. The terminal can now be closed by clicking the X button in the top-right corner of the window.
 
 ***
 
