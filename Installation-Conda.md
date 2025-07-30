@@ -12,7 +12,7 @@ This guide provides instructions for setting up the necessary environment and to
 The `1.linuxsetup.sh` script automates the installation of Miniconda and the setup of the Conda environment.  
 1. Before running the script, it's recommended to update your system:
 ```bash
-sudo dnf update
+sudo apt update
 ```  
 2. Navigate to the scripts directory in your terminal.
 ```bash
