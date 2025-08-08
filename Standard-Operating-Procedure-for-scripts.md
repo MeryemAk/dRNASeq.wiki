@@ -13,6 +13,7 @@ pwd  # Show the current location (=home directory)
 ```bash
 git clone https://github.com/MeryemAk/dRNASeq
 ```  
+> Only execute this command if you have not cloned the repository before.
 
 #### 5. Navigate to the scripts directory and make sure all scripts are executable.
 ```bash
