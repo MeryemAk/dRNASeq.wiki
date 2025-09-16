@@ -1,4 +1,4 @@
-1) Set up Docker on Ubuntu:
+1) Set up Docker on Ubuntu (only has to be done once):
 ```bash
 # Add Docker's official GPG key:
 sudo apt-get update
