@@ -36,21 +36,25 @@ ncbi_dataset > ncbi_dataset > data > GCF_000001405.40/
 > find . -name "*Zone.Identifier" -type f -delete
 >```
 
-8. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this execute the following command:
+8. The reference genome needs to be indexed for Minimap2. Indexing is necessary because it significantly speeds up alignment and reduces memory usage. To do this open the terminal and execute the following commands:
 ```bash
-# General indexing command
-minimap2 -x map-ont -d <output_index_file> <input_reference_genome>
-#* -d → Creates an index
-#* <output_index_file> → The .mmi file that stores the indexed genome
-#* <input_reference_genome> → The .fna file containing the reference sequences
-
-# In this situation
-minimap2 -x map-ont -d human_ref.mmi human_ref.fna
+cd $HOME/dRNASeq/reference_genomes/                 # Navigate to reference_genomes/ directory
+minimap2 -x map-ont -d human_ref.mmi human_ref.fna  # Execute the indexing command
 ```
-This command creates `human_ref.mmi`, which is necessary for mapping. 
+This command creates `human_ref.mmi`, which is necessary for mapping.  
+The general indexing command looks like this:  
+minimap2 -x map-ont -d <output_index_file> <input_reference_genome>
+* -d → Creates an index
+* <output_index_file> → The .mmi file that stores the indexed genome
+* <input_reference_genome> → The .fna file containing the reference sequences
+
 
 ## Download reference genome and annotation file for Candida albicans  
 Follow the same steps from [Homo sapiens](https://github.com/MeryemAk/dRNASeq/wiki/Reference-genomes#download-reference-genome-and-annotation-file-for-Homo-sapiens) for Candida albicans or any other fungi.
+
+After downloading the files, change their name within the 'GCF' folder:
+- `genomic.gtf`--> `candida_annotation.gtf`
+- fna file --> `candida_ref.fna` 
 
 ## Download reference genome and annotation file for any bacteria 
 1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/). Type `Staphylococcus aureus` (or any other bacteria name) in the search bar and hit the `search` button.  
@@ -79,7 +83,7 @@ Move down to line 17 and press enter. Add the copied RefSeq number underneath th
 
 7. Download the NCBI genome download tool in the terminal with:
 ```bash
-pip install ncbi-genome-download
+pip install --no-cache-dir ncbi-genome-download
 ```  
 <img src="https://github.com/user-attachments/assets/6052f708-4212-499d-b753-9c1bbecd8db2" width="500">
 
